@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of a UiPath RPA Developer with 3.4 years of experience in enterprise automation, intelligent automation, Python, APIs and production support.">
+  <meta name="theme-color" content="#101827">
+  <title>UiPath RPA Developer | Automation Engineering Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111c2e;
+      --surface-2: #17243a;
+      --line: rgba(180, 198, 224, .16);
+      --text: #edf3fb;
+      --muted: #a8b6ca;
+      --accent: #6ea8fe;
+      --accent-2: #55d6be;
+      --warm: #f2c879;
+      --radius: 18px;
+      --shadow: 0 18px 55px rgba(0,0,0,.22);
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      margin: 0; background:
+        radial-gradient(circle at 80% 0%, rgba(72,126,207,.16), transparent 32rem),
+        radial-gradient(circle at 0% 35%, rgba(51,190,169,.08), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .nav {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11,18,32,.86); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 750; letter-spacing: -.02em; }
+    .brand-mark {
+      width: 34px; height: 34px; display: grid; place-items: center; border-radius: 11px;
+      color: #071322; background: linear-gradient(135deg, var(--accent), var(--accent-2)); font-weight: 900;
+    }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: .88rem; font-weight: 650; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--text); }
+    .menu-btn { display: none; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+    .hero { padding: 82px 0 58px; }
+    .eyebrow { display: inline-flex; gap: 9px; align-items: center; color: var(--accent-2); font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 25px; height: 2px; background: currentColor; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(270px, 0.78fr);
+      gap: 38px;
+      align-items: center;
+    }
+    h1 { max-width: 850px; margin: 18px 0 18px; font-size: clamp(2.35rem, 5.2vw, 4.3rem); line-height: 1.05; letter-spacing: -.055em; }
+    .gradient { background: linear-gradient(100deg, #f4f8ff 10%, #8ebaff 55%, #62ddc7 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 800px; color: var(--muted); font-size: clamp(1rem, 1.8vw, 1.12rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-photo-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .photo-card {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      padding: 12px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(110, 168, 254, .28), rgba(85, 214, 190, .24) 50%, rgba(17, 28, 46, .95));
+      border: 1px solid rgba(133, 169, 220, .28);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .38);
+    }
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #16243b 0%, #0d1626 100%);
+      display: grid;
+      place-items: center;
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .photo-placeholder-svg {
+      width: 68%;
+      height: auto;
+      opacity: .85;
+    }
+    .photo-upload-btn {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(180, 198, 224, .28);
+      background: rgba(11, 18, 32, .84);
+      backdrop-filter: blur(10px);
+      color: var(--text);
+      font-size: .76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .18s ease, border-color .18s ease;
+    }
+    .photo-upload-btn:hover {
+      background: rgba(23, 36, 58, .96);
+      border-color: var(--accent-2);
+    }
+    .photo-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 4px 6px 2px;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: .78rem;
+      font-weight: 700;
+      color: #aaf2e4;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-2);
+      box-shadow: 0 0 0 4px rgba(85, 214, 190, .18);
+    }
+    .cert-mini {
+      font-size: .74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 17px; border-radius: 11px; font-weight: 750; font-size: .92rem; text-decoration: none; transition: transform .18s ease, background .18s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: #071322; background: linear-gradient(120deg, var(--accent), var(--accent-2)); }
+    .btn-secondary { border: 1px solid var(--line); background: rgba(255,255,255,.035); color: var(--text); }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 42px; }
+    .metric { padding: 18px; border: 1px solid var(--line); border-radius: 15px; background: rgba(17,28,46,.72); }
+    .metric strong { display: block; font-size: 1.55rem; line-height: 1.25; letter-spacing: -.04em; }
+    .metric span { color: var(--muted); font-size: .82rem; }
+    section { padding: 42px 0; }
+    .section-head { max-width: 760px; margin-bottom: 24px; }
+    .kicker { color: var(--accent-2); font-size: .75rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+    h2 { margin: 7px 0 8px; font-size: clamp(1.7rem, 3.4vw, 2.45rem); line-height: 1.15; letter-spacing: -.04em; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .grid { display: grid; gap: 16px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .panel {
+      padding: 23px; border: 1px solid var(--line); border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(23,36,58,.92), rgba(17,28,46,.88)); box-shadow: var(--shadow);
+    }
+    .panel h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .panel p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .icon-box { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 15px; border-radius: 12px; color: var(--accent-2); background: rgba(85,214,190,.10); font-size: 1.15rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+    .tag { padding: 6px 10px; border: 1px solid rgba(133,169,220,.22); border-radius: 999px; color: #d5e5fb; background: rgba(110,168,254,.08); font-size: .79rem; font-weight: 650; }
+    .tag.ai { border-color: rgba(85,214,190,.25); color: #aaf2e4; background: rgba(85,214,190,.08); }
+    .tag.learning { border-color: rgba(242,200,121,.28); color: #f4dba9; background: rgba(242,200,121,.07); }
+    .muted-note { margin-top: 14px !important; padding-left: 13px; border-left: 2px solid var(--warm); font-size: .84rem !important; }
+    .timeline { display: grid; gap: 0; }
+    .step { display: grid; grid-template-columns: 46px 1fr; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+    .step:last-child { border-bottom: 0; }
+    .step-num { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px; background: rgba(110,168,254,.12); color: var(--accent); font-weight: 850; }
+    .step h3 { margin: 0 0 3px; font-size: .98rem; }
+    .step p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .project { position: relative; overflow: hidden; }
+    .project::after { content: ""; position: absolute; width: 180px; height: 180px; right: -85px; top: -85px; border-radius: 50%; background: rgba(85,214,190,.07); }
+    .project-label { color: var(--accent-2); font-size: .75rem; font-weight: 850; text-transform: uppercase; letter-spacing: .1em; }
+    .project h3 { font-size: 1.25rem; margin: 8px 0; }
+    .project ul { color: var(--muted); padding-left: 19px; margin: 13px 0 0; font-size: .9rem; }
+    .project li { margin: 6px 0; }
+    .project-list { color: var(--muted); padding-left: 19px; margin: 13px 0 0; font-size: .92rem; }
+    .project-list li { margin: 10px 0; }
+    .project-grid { align-items: stretch; }
+    .project-detail { margin-top: 13px; }
+    .project-detail strong { display: block; color: var(--text); font-size: .88rem; margin-bottom: 3px; }
+    .project-detail p { color: var(--muted); font-size: .88rem; margin: 0; }
+    .callout { border: 1px solid rgba(85,214,190,.22); background: linear-gradient(120deg, rgba(85,214,190,.09), rgba(110,168,254,.07)); border-radius: var(--radius); padding: 24px; }
+    .callout p { color: var(--muted); margin: 8px 0 0; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 15px; }
+    .links a { color: #b8d4ff; font-size: .88rem; font-weight: 700; text-underline-offset: 4px; }
+    footer { margin-top: 38px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
+    :focus-visible { outline: 3px solid var(--warm); outline-offset: 3px; }
+    @media (max-width: 850px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: .8rem; }
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-photo-wrap { order: -1; }
+      .photo-card { max-width: 280px; }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .nav-inner { min-height: 62px; }
+      .menu-btn { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 62px; left: 0; right: 0; padding: 12px 20px 18px; background: #101a2a; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; }
+      .nav-links.open { display: flex; }
+      .nav-links a { width: 100%; padding: 7px 0; font-size: .9rem; }
+      .hero { padding: 58px 0 38px; }
+      .metrics { grid-template-columns: repeat(2,1fr); }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      section { padding: 32px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <span class="brand-mark">RPA</span>
+        <span>Automation Engineering</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#certification">Certification & Training</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#project">Project</a>
+        <a href="#production-rca">Production & RCA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">UiPath RPA Developer · 3.4 Years Experience</span>
+            <h1>Building reliable automation for <span class="gradient">real business outcomes.</span></h1>
+            <p class="hero-copy">
+              UiPath RPA Developer with 3.4 years of experience designing, developing, and supporting
+              enterprise automation across Finance, Accounting, and Healthcare. Focused on scalable
+              workflows, API-led integrations, data processing, intelligent document automation, and
+              dependable production delivery.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#expertise">Explore technical expertise</a>
+              <a class="btn btn-secondary" href="#production-rca">View Production & RCA playbook</a>
+            </div>
+          </div>
+
+          <!-- Right-aligned Executive Profile Photo Card -->
+          <aside class="hero-photo-wrap" aria-label="Profile portrait">
+            <div class="photo-card">
+              <div class="photo-frame" id="photoFrame">
+                <!-- Replace 'profile.jpg' with your actual headshot file path -->
+                <img id="profileImage" src="profile.jpg" alt="UiPath RPA Developer Profile Portrait" style="display:none;" onload="this.style.display='block'; document.getElementById('defaultAvatarSvg').style.display='none';" onerror="this.style.display='none'; document.getElementById('defaultAvatarSvg').style.display='block';">
+                <svg id="defaultAvatarSvg" class="photo-placeholder-svg" viewBox="0 0 240 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile photo placeholder">
+                  <circle cx="120" cy="96" r="46" fill="url(#avatarGrad)" fill-opacity="0.25" stroke="url(#avatarGrad)" stroke-width="3"/>
+                  <path d="M42 248C42 199.399 76.9218 164 120 164C163.078 164 198 199.399 198 248" fill="url(#avatarGrad)" fill-opacity="0.18" stroke="url(#avatarGrad)" stroke-width="3" stroke-linecap="round"/>
+                  <text x="120" y="268" text-anchor="middle" fill="#a8b6ca" font-family="Inter, sans-serif" font-size="11" font-weight="600">Replace with profile.jpg</text>
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="42" y1="50" x2="198" y2="248" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#6EA8FE"/>
+                      <stop offset="1" stop-color="#55D6BE"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <label for="photoInput" class="photo-upload-btn" title="Preview your local profile photo">
+                  <span aria-hidden="true">📷</span> Preview Photo
+                </label>
+                <input type="file" id="photoInput" accept="image/*" hidden>
+              </div>
+              <div class="photo-meta">
+                <span class="status-pill"><span class="status-dot"></span>Open to RPA Roles</span>
+                <span class="cert-mini">UiPath Certified</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="metrics" aria-label="Experience highlights">
+          <div class="metric"><strong>3.4 yrs</strong><span>Total professional experience</span></div>
+          <div class="metric"><strong>3.2 yrs</strong><span>UiPath automation experience</span></div>
+          <div class="metric"><strong>20+</strong><span>Processes automated*</span></div>
+          <div class="metric"><strong>75%+</strong><span>Manual effort reduction in a project*</span></div>
+        </div>
+        <p style="color:var(--muted);font-size:.76rem;margin:10px 2px 0;">*Project metrics based on the experience details supplied for this profile; retain only if you can substantiate them in an interview.</p>
+      </section>
+
+      <!-- Professional Profile Section -->
+      <section id="profile">
+        <div class="section-head">
+          <span class="kicker">Professional profile</span>
+          <h2>From process understanding to production support</h2>
+          <p>Automation delivery is more than building a workflow. It requires understanding the business process, designing for exceptions, validating outcomes, and supporting the solution after go-live.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="panel">
+            <div class="icon-box" aria-hidden="true">⌘</div>
+            <h3>Business process understanding</h3>
+            <p>Translate business requirements into automation designs, identify exception scenarios, and align workflows with operational needs.</p>
+          </article>
+          <article class="panel">
+            <div class="icon-box" aria-hidden="true">⚙</div>
+            <h3>Automation engineering</h3>
+            <p>Build maintainable UiPath workflows using reusable components, structured exception handling, queues, assets, and framework-based design.</p>
+          </article>
+          <article class="panel">
+            <div class="icon-box" aria-hidden="true">↗</div>
+            <h3>Production ownership</h3>
+            <p>Support releases, investigate failures, perform root-cause analysis, coordinate fixes, and help maintain reliable bot operations.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Technical Expertise Section -->
+      <section id="expertise">
+        <div class="section-head">
+          <span class="kicker">Technical expertise</span>
+          <h2>Tools and technologies</h2>
+          <p>A broad automation toolkit spanning UiPath development, intelligent automation, programming, enterprise integrations, delivery practices, and version control.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="panel">
+            <h3>RPA & UiPath</h3>
+            <p>Building, structuring, orchestrating, and maintaining attended and unattended automations.</p>
+            <div class="tags">
+              <span class="tag">UiPath Studio & Web Studio</span><span class="tag">Orchestrator</span>
+              <span class="tag">REFramework</span><span class="tag">Queues</span><span class="tag">Assets</span>
+              <span class="tag">Storage Buckets</span><span class="tag">Classic & Modern Experience</span>
+              <span class="tag">Attended & Unattended Bots</span><span class="tag">Object Repository</span>
+              <span class="tag">Custom Libraries</span><span class="tag">UiPath Triggers</span><span class="tag">Cron Expressions</span>
+            </div>
+          </article>
+          <article class="panel">
+            <h3>AI & Intelligent Automation</h3>
+            <p>Document processing and AI-assisted capabilities within enterprise automation workflows.</p>
+            <div class="tags">
+              <span class="tag ai">UiPath IXP</span><span class="tag ai">Document Understanding (Classic / Modern)</span>
+              <span class="tag ai">AI Center</span><span class="tag ai">Action Center</span>
+              <span class="tag ai">Generative Extractor</span><span class="tag ai">UiPath GenAI Activities</span>
+              <span class="tag ai">UiPath AI Agents</span><span class="tag ai">LLM Integration</span>
+              <span class="tag ai">Prompt Engineering</span>
+            </div>
+          </article>
+          <article class="panel">
+            <h3>Programming & Data</h3>
+            <p>Implementing business logic, data transformations, resilient workflows, and troubleshooting.</p>
+            <div class="tags">
+              <span class="tag">VB.NET</span><span class="tag">Python</span><span class="tag">SQL & Databases</span>
+              <span class="tag">LINQ</span><span class="tag">OCR</span><span class="tag">Regex</span>
+              <span class="tag">Exception Handling</span><span class="tag">Retry Mechanisms</span>
+              <span class="tag">Logging</span><span class="tag">Workflow Design</span><span class="tag">Debugging</span>
+            </div>
+          </article>
+          <article class="panel">
+            <h3>Automation & Integration</h3>
+            <p>Automating business applications and connecting workflows with enterprise services and data.</p>
+            <div class="tags">
+              <span class="tag">Web & Legacy Desktop Applications</span><span class="tag">Excel</span>
+              <span class="tag">SharePoint</span><span class="tag">Outlook</span><span class="tag">PDF</span>
+              <span class="tag">VBA Macros</span><span class="tag">API Automation</span><span class="tag">REST APIs</span>
+              <span class="tag">HTTP Requests</span><span class="tag">JSON</span><span class="tag">XML</span>
+              <span class="tag">Postman</span><span class="tag">Orchestrator APIs</span><span class="tag">Integration Services</span>
+            </div>
+          </article>
+          <article class="panel">
+            <h3>Delivery & Collaboration</h3>
+            <p>Taking automation from requirements and solution design through testing, release, and operational support.</p>
+            <div class="tags">
+              <span class="tag">SDLC</span><span class="tag">Agile / Scrum</span><span class="tag">Requirements Analysis</span>
+              <span class="tag">Solution Design Documents (SDD)</span><span class="tag">Process Flowcharts</span>
+              <span class="tag">Unit Testing</span><span class="tag">End-to-End UAT</span><span class="tag">Debugging</span>
+              <span class="tag">Root Cause Analysis (RCA)</span><span class="tag">Production Support</span>
+              <span class="tag">Change Management</span><span class="tag">On-site Stakeholder Collaboration</span>
+            </div>
+          </article>
+          <article class="panel">
+            <h3>Version Control & Configuration</h3>
+            <p>Maintaining source control, configuration consistency, and collaborative development quality.</p>
+            <div class="tags">
+              <span class="tag">Git</span><span class="tag">GitHub</span>
+              <span class="tag">Configuration Management</span><span class="tag">Code Reviews</span>
+            </div>
+          </article>
+        </div>
+        <p class="muted-note">Keep each technology on the portfolio only where you can confidently explain your practical exposure. Distinguish production implementation from training, proof of concept, or working knowledge during interviews.</p>
+      </section>
+
+      <!-- Certification & Training Section -->
+      <section id="certification">
+        <div class="section-head">
+          <span class="kicker">Professional development</span>
+          <h2>Certification & Training</h2>
+          <p>UiPath certification pathways and instructor-led training focused on advanced automation, intelligent document processing, and agentic automation.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="panel">
+            <div class="icon-box" aria-hidden="true">✦</div>
+            <h3>UiPath Certifications</h3>
+            <ul class="project-list">
+              <li>UiPath Certified Professional Advanced Automation Developer — Academy<br><a href="https://credentials.uipath.com/963a0e65-ed14-4940-8a26-0e0425d19d82#acc.mtISWUsw" target="_blank" rel="noopener noreferrer">View certification credential ↗</a></li>
+              <li>UiPath Certified Specialized AI Associate — Academy</li>
+              <li>UiPath Certified Associate Agentic Automation Developer — Academy</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <div class="icon-box" aria-hidden="true">▣</div>
+            <h3>UiPath Training — Offline (Instructor-Led)</h3>
+            <p>IXP, Document Understanding (Modern), Generative Extractor, Automation & Integration Services, and Agentic Automation (AI Agents, Maestro BPMN).</p>
+            <p class="muted-note">Organized by Valenta.io | Delivered on-site by the UiPath Team | September 2026</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- End-to-End Delivery Section -->
+      <section id="delivery">
+        <div class="section-head">
+          <span class="kicker">End-to-end delivery</span>
+          <h2>How I approach an automation lifecycle</h2>
+          <p>Structured delivery with business context, technical quality, and operational readiness.</p>
+        </div>
+        <div class="panel timeline">
+          <div class="step"><span class="step-num">01</span><div><h3>Discover & analyse</h3><p>Understand the process, business rules, application landscape, volumes, risks, and exception scenarios.</p></div></div>
+          <div class="step"><span class="step-num">02</span><div><h3>Design & develop</h3><p>Prepare solution design, build reusable UiPath workflows, integrate APIs or databases, and implement robust exception handling.</p></div></div>
+          <div class="step"><span class="step-num">03</span><div><h3>Test & validate</h3><p>Support functional testing and UAT, validate business scenarios, and coordinate fixes for defects and edge cases.</p></div></div>
+          <div class="step"><span class="step-num">04</span><div><h3>Deploy & orchestrate</h3><p>Coordinate release deployment, publish packages, configure Orchestrator resources, and schedule or monitor jobs.</p></div></div>
+          <div class="step"><span class="step-num">05</span><div><h3>Operate & improve</h3><p>Monitor production runs, analyse logs, perform RCA, resolve issues, and improve reliability based on operational feedback.</p></div></div>
+        </div>
+      </section>
+
+      <!-- Selected Project Experience Section -->
+      <section id="project">
+        <div class="section-head">
+          <span class="kicker">Selected project experience</span>
+          <h2>Automation projects across business domains</h2>
+          <p>Five case studies demonstrating process understanding, UiPath engineering, intelligent document processing, integration design, and operational outcomes.</p>
+        </div>
+        <div class="grid grid-2 project-grid">
+          <article class="panel project">
+            <span class="project-label">01 · Finance domain · Delivered project</span>
+            <h3>Tax Return Processing Automation</h3>
+            <p>Automated individual and business tax-return processing through a coordinated suite of unattended workflows.</p>
+            <div class="project-detail"><strong>Business Problem</strong><p>High-volume return processing involved repetitive filing and status activities across multiple environments. Manual coordination increased turnaround time and made audit traceability important.</p></div>
+            <div class="project-detail"><strong>Technical Expertise</strong><p>UiPath Studio, REFramework concepts, Orchestrator, queues and triggers, unattended robots, REST APIs, SQL/database audit logging, exception handling.</p></div>
+            <div class="project-detail"><strong>Solution Approach / Design</strong><p>Designed a queue-driven automation suite of nine workflows covering Return Filing, Restore, E-File, and Status Check. Orchestrator managed execution across production, preparer workstations, and secure-server environments. Backend API integration and centralized database logs supported status tracking and auditability.</p></div>
+            <div class="project-detail"><strong>Business Impact</strong><p>Reported reduction of more than 75% in manual operations, with improved processing consistency, traceability, and operational visibility.</p></div>
+            <div class="tags"><span class="tag">Queue-based automation</span><span class="tag">Orchestrator</span><span class="tag">REST APIs</span><span class="tag">SQL</span><span class="tag">Unattended Bots</span></div>
+          </article>
+
+          <article class="panel project">
+            <span class="project-label">02 · Healthcare domain · Portfolio case study</span>
+            <h3>Healthcare Document & Case Processing</h3>
+            <p>A document-centric workflow for handling incoming healthcare records and routing validated cases to the appropriate operational queue.</p>
+            <div class="project-detail"><strong>Business Problem</strong><p>Healthcare operations can receive information in different formats and channels. Manual review, data entry, and follow-up can create delays, inconsistent records, and avoidable rework.</p></div>
+            <div class="project-detail"><strong>Technical Expertise</strong><p>UiPath Studio, Orchestrator, queues, Excel/PDF handling, OCR and Regex, SQL, structured exception handling, and Document Understanding capabilities where applicable.</p></div>
+            <div class="project-detail"><strong>Solution Approach / Design</strong><p>Map the intake process; classify incoming files; extract or capture required fields; validate mandatory values and business rules; route incomplete or low-confidence cases for human review; and update the downstream system with processing status. Keep validation, exception, and audit steps separate from the main workflow.</p></div>
+            <div class="project-detail"><strong>Business Impact</strong><p>Position the outcome around reduced repetitive data entry, more consistent validation, faster case routing, and clearer exception visibility. Add actual volume, accuracy, or time-saved figures only when you can verify them.</p></div>
+            <div class="tags"><span class="tag">Healthcare operations</span><span class="tag">PDF / OCR</span><span class="tag">Validation</span><span class="tag">Human review</span><span class="tag">Exception handling</span></div>
+          </article>
+
+          <article class="panel project">
+            <span class="project-label">03 · Accounting domain · Portfolio case study</span>
+            <h3>Accounts Payable & Invoice Validation</h3>
+            <p>A structured workflow for capturing invoice information, checking business rules, and preparing validated records for downstream accounting processing.</p>
+            <div class="project-detail"><strong>Business Problem</strong><p>Invoice handling often requires repetitive extraction from PDFs or emails, comparison against reference data, duplicate checks, and follow-up on mismatches.</p></div>
+            <div class="project-detail"><strong>Technical Expertise</strong><p>UiPath Studio, Excel, Outlook, PDF activities, OCR/Regex, VB.NET, LINQ, SQL, REST/HTTP requests, JSON, queues, and Orchestrator.</p></div>
+            <div class="project-detail"><strong>Solution Approach / Design</strong><p>Collect invoices from the agreed source; extract key fields; normalize supplier, invoice number, date, and amount; validate mandatory fields and duplicate conditions against reference data; route exceptions for review; and write validated results and processing status to the target system or database.</p></div>
+            <div class="project-detail"><strong>Business Impact</strong><p>Describe improvements in data quality, duplicate detection, processing turnaround, and reduced manual checks. Include only measured time savings or accuracy improvements from the actual implementation.</p></div>
+            <div class="tags"><span class="tag">Invoice processing</span><span class="tag">Excel / PDF</span><span class="tag">SQL</span><span class="tag">Business validation</span><span class="tag">API integration</span></div>
+          </article>
+
+          <article class="panel project">
+            <span class="project-label">04 · Finance / Transaction operations · Delivered project</span>
+            <h3>AI-Powered Transaction Reconciliation</h3>
+            <p>An intelligent automation solution that validates and reconciles transactions between source documents and a web application using AI-powered extraction and tolerance-based validation.</p>
+            <div class="project-detail"><strong>Business Problem</strong><p>Transaction details had to be interpreted from source documents and compared with records in a web application. Differences across transaction types required consistent validation, clear exception visibility, and a recurring process for review and resolution.</p></div>
+            <div class="project-detail"><strong>Technical Expertise</strong><p>UiPath IXP, Generative Extractor, UiPath Studio, UiPath Apps, web application automation, transaction-type validation, tolerance-based business rules, job summary reporting, exception handling, notifications, and escalation workflows.</p></div>
+            <div class="project-detail"><strong>Solution Approach / Design</strong><p>Used IXP and Generative Extractor to extract transaction data from source documents. Applied transaction-type-specific validation and tolerance rules against the corresponding web application records. Flagged mismatches for review and generated a job summary report showing the percentage of transactions reconciled. Built a UiPath App so clients could review flagged exceptions and trigger resolution actions. Automated notifications and escalation as part of the weekly reconciliation cycle.</p></div>
+            <div class="project-detail"><strong>Business Impact</strong><p>Provided a measurable view of reconciliation progress through the percentage-reconciled summary, improved visibility of mismatches, and gave clients a structured interface to review exceptions and initiate resolution. Weekly notifications and escalation helped standardize follow-up. Add actual reconciliation-rate or time-saving figures only if you have measured results.</p></div>
+            <div class="tags"><span class="tag">UiPath IXP</span><span class="tag">Generative Extractor</span><span class="tag">UiPath Apps</span><span class="tag">Tolerance-based validation</span><span class="tag">Exception management</span><span class="tag">Weekly reconciliation</span></div>
+          </article>
+
+          <article class="panel project">
+            <span class="project-label">05 · Enterprise operations · Portfolio case study</span>
+            <h3>Cross-Functional Operations Automation</h3>
+            <p>Automations connecting business applications and shared data sources to reduce repetitive coordination across operational teams.</p>
+            <div class="project-detail"><strong>Business Problem</strong><p>Recurring operational activities can involve moving data between web or legacy applications, spreadsheets, shared repositories, and email. Manual hand-offs can cause delays, missed updates, and limited process visibility.</p></div>
+            <div class="project-detail"><strong>Technical Expertise</strong><p>UiPath Studio, web and desktop automation, Excel/VBA, SharePoint, Outlook, SQL, REST APIs, Orchestrator assets and triggers, Git, and production support practices.</p></div>
+            <div class="project-detail"><strong>Solution Approach / Design</strong><p>Break the process into reusable workflow components; centralize configurable values in assets or configuration files; automate application updates and data exchange; add validation, retry, logging, and exception paths; and schedule or monitor execution through Orchestrator. Validate end-to-end scenarios with business users before release.</p></div>
+            <div class="project-detail"><strong>Business Impact</strong><p>Connect the result to fewer manual hand-offs, more reliable updates, improved turnaround, and better operational visibility. Select one real process from your HR, Operations, or other cross-department work and replace this overview with its actual details.</p></div>
+            <div class="tags"><span class="tag">Cross-application automation</span><span class="tag">Excel / SharePoint</span><span class="tag">REST APIs</span><span class="tag">Orchestrator</span><span class="tag">Production support</span></div>
+          </article>
+        </div>
+        <p class="muted-note">Accuracy note: Projects 01 and 04 reflect project details you supplied. Projects 02, 03, and 05 are experience-level case-study structures based on your stated domains and skill set, not verified project histories. Before publishing, replace illustrative descriptions with the exact workflows you worked on, remove technologies you did not use hands-on, and include only business-impact figures you can substantiate.</p>
+      </section>
+
+      <!-- Production Support, Incident Handling & RCA Section -->
+      <section id="production-rca">
+        <div class="section-head">
+          <span class="kicker">Production Support & Live Incident Engineering</span>
+          <h2>Root Cause Analysis (RCA) & Live Execution Fixes</h2>
+          <p>Real-world production issues encountered during live unattended and API-driven bot execution, along with systematic root cause analysis, code-level remediation, and preventive guardrails.</p>
+        </div>
+        <div class="grid grid-2 project-grid">
+          <!-- Scenario 01 -->
+          <article class="panel project">
+            <span class="project-label">Scenario 01 · UI Automation & DOM Stability</span>
+            <h3>Dynamic Selector & Web Portal DOM Changes in Unattended Execution</h3>
+            <p>Sudden spike in <code>SelectorNotFoundException</code> faults across unattended bots following a minor upstream web portal release.</p>
+            <div class="project-detail">
+              <strong>Symptom / Live Incident</strong>
+              <p>Scheduled night-run jobs began faulting mid-transaction during form submission, even though manual login and visual page layout appeared unchanged to business users.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Root Cause Analysis (RCA)</strong>
+              <p>Comparing captured exception screenshots and DOM attributes against UAT baselines revealed that the web vendor introduced dynamically generated React container IDs (<code>id="form-wrapper-8492"</code>) and shifted CSS class indices, breaking rigid index-based (<code>idx</code>) selectors.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Resolution & Fix</strong>
+              <p>Replaced volatile attributes with stable semantic attributes (<code>aria-label</code>, <code>aaname</code>, <code>data-testid</code>), implemented Modern Design fuzzy selectors anchored to static field labels, and centralized UI descriptors inside a shared <strong>Object Repository</strong> library so a single package update fixed multiple downstream bots.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Prevention & Guardrail</strong>
+              <p>Enforced strict code-review rules banning <code>idx</code> attributes and wildcard-heavy selectors, added pre-step element existence checks (<code>Check App State</code>), and configured automated exception screenshot capture into a secured audit folder.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Object Repository</span>
+              <span class="tag">Fuzzy & Anchor Selectors</span>
+              <span class="tag">Check App State</span>
+              <span class="tag">DOM Inspection</span>
+            </div>
+          </article>
+
+          <!-- Scenario 02 -->
+          <article class="panel project">
+            <span class="project-label">Scenario 02 · Concurrency & API Throttling</span>
+            <h3>Orchestrator Queue Item Deadlocks & API Rate-Limit Throttling</h3>
+            <p>Intermittent HTTP <code>429 Too Many Requests</code> errors and duplicate transaction updates when scaling from 1 to 4 concurrent unattended runners.</p>
+            <div class="project-detail">
+              <strong>Symptom / Live Incident</strong>
+              <p>During peak month-end processing, multi-bot execution triggered burst API failures, causing valid transactions to fail as System Exceptions and exhaust REFramework max retry limits within seconds.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Root Cause Analysis (RCA)</strong>
+              <p>Orchestrator logs and Postman trace analysis showed all four robots simultaneously requesting fresh OAuth bearer tokens on every transaction and exceeding the target REST API's 60 requests/minute threshold without respecting the response <code>Retry-After</code> header.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Resolution & Fix</strong>
+              <p>Cached the OAuth token in memory with expiry timestamp validation to eliminate redundant auth calls. Wrapped HTTP Request activities in an exponential backoff retry loop with randomized jitter, and used <code>Postpone Transaction Item</code> to defer throttled queue items by 2 minutes instead of burning retry counts.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Prevention & Guardrail</strong>
+              <p>Configured queue-level concurrency caps and trigger staggering in Orchestrator, separated transient network/rate-limit exceptions from permanent validation errors, and logged HTTP status codes and correlation IDs for rapid API triage.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Orchestrator Queues</span>
+              <span class="tag">HTTP 429 Handling</span>
+              <span class="tag">Exponential Backoff</span>
+              <span class="tag">Token Caching</span>
+            </div>
+          </article>
+
+          <!-- Scenario 03 -->
+          <article class="panel project">
+            <span class="project-label">Scenario 03 · High-Volume Data & Memory Management</span>
+            <h3>Memory Leaks & Excel COM Object Locks in Large Batch Runs</h3>
+            <p>Bot execution slowdown and <code>The RPC server is unavailable (0x800706BA)</code> crashes when processing 50,000+ row Excel reconciliation files.</p>
+            <div class="project-detail">
+              <strong>Symptom / Live Incident</strong>
+              <p>Jobs processed the first ~12,000 records smoothly, then progressively degraded in speed until Excel froze or crashed, leaving locked <code>.xlsx</code> files on shared network drives.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Root Cause Analysis (RCA)</strong>
+              <p>VM Performance Monitor logs showed <code>EXCEL.EXE</code> memory climbing past 3.5 GB due to row-by-row UI/COM interactions inside a loop, combined with lingering orphaned Excel background processes from prior aborted runs holding file locks.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Resolution & Fix</strong>
+              <p>Eliminated row-level Excel UI activities; read entire sheets into memory via <strong>Workbook Read Range</strong>, performed fast in-memory filtering and joins using <strong>LINQ / DataTables</strong>, and wrote results back in a single bulk operation. Added explicit <code>GC.Collect()</code> and safe process cleanup in the REFramework <em>End Process</em> state.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Prevention & Guardrail</strong>
+              <p>Standardized a pre-execution environment hygiene workflow to close stale target processes safely, banned Excel Application Scope inside high-volume loops, and partitioned large datasets into manageable transaction chunks.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Workbook Activities</span>
+              <span class="tag">LINQ & DataTables</span>
+              <span class="tag">COM Lifecycle</span>
+              <span class="tag">REFramework Cleanup</span>
+            </div>
+          </article>
+
+          <!-- Scenario 04 -->
+          <article class="panel project">
+            <span class="project-label">Scenario 04 · VDI Infrastructure & Session Security</span>
+            <h3>Unattended Robot Session & Screen Resolution Mismatch on VM Runs</h3>
+            <p>Automations passing 100% in attended studio tests but failing immediately with image/coordinate timeouts when triggered unattended on locked VDIs.</p>
+            <div class="project-detail">
+              <strong>Symptom / Live Incident</strong>
+              <p>Early-morning scheduled triggers failed on legacy desktop Citrix/ERP screens because modal buttons were clipped off-screen or RDP sessions defaulted to a tiny <code>800x600</code> console viewport.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Root Cause Analysis (RCA)</strong>
+              <p>Inspecting diagnostic screenshots confirmed that when an engineer disconnected via standard RDP close instead of signing out, Windows retained an active console session with low resolution, overriding the UiPath Robot service display settings. Additionally, an expired service-account password caused silent login lockouts.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Resolution & Fix</strong>
+              <p>Configured explicit unattended runtime settings in Orchestrator (<code>LoginToConsole = False</code>, Width: <code>1920</code>, Height: <code>1080</code>, Depth: <code>32</code>), enforced clean user sign-off policies on bot VMs, and integrated credential retrieval with <strong>Orchestrator Assets / CyberArk</strong> alongside a pre-flight login health check.</p>
+            </div>
+            <div class="project-detail">
+              <strong>Prevention & Guardrail</strong>
+              <p>Established a deployment readiness checklist verifying VM screen resolution, Chrome/Edge extension policy persistence, and proactive password-expiry alerts 14 days prior to rotation windows.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Unattended VDI</span>
+              <span class="tag">LoginToConsole</span>
+              <span class="tag">Credential Management</span>
+              <span class="tag">Orchestrator Alerts</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Operational Triage & RCA Callout -->
+        <div class="callout" style="margin-top:16px">
+          <strong>Live Production Support & RCA Discipline</strong>
+          <p>Effective production ownership follows a structured four-step triage loop: <strong>1) Contain & Protect Data</strong> (pause triggers or postpone queue items to prevent cascading corruptions), <strong>2) Isolate & Reproduce</strong> (correlate Orchestrator execution logs, exception screenshots, and API payloads), <strong>3) Remediate Cleanly</strong> (deploy tested fixes through Git code review and UAT validation), and <strong>4) Harden the Framework</strong> (document RCA findings and add automated retries, alerts, or validation guardrails so the same incident never recurs).</p>
+          <div class="links">
+            <a href="#delivery">Review End-to-End Delivery Lifecycle ↑</a>
+            <a href="#project">Explore Delivered Case Studies ↑</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div><strong>UiPath RPA Developer | Automation Engineering</strong></div>
+        <div>Professional profile and technical portfolio. Update project metrics and production RCA examples to reflect your verified hands-on experience before sharing with recruiters.</div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Mobile navigation drawer toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Live browser preview for user's local profile photo
+    const photoInput = document.getElementById('photoInput');
+    const profileImage = document.getElementById('profileImage');
+    const defaultAvatarSvg = document.getElementById('defaultAvatarSvg');
+    if (photoInput && profileImage) {
+      photoInput.addEventListener('change', (event) => {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          profileImage.src = e.target.result;
+          profileImage.style.display = 'block';
+          if (defaultAvatarSvg) defaultAvatarSvg.style.display = 'none';
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+  </script>
+</body>
+</html>

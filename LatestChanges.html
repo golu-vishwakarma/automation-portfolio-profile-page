@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of a UiPath RPA Developer with 3.4 years of experience in enterprise automation, intelligent automation, Python, APIs and production support.">
+  <meta name="theme-color" content="#F7F6F2">
+  <title>UiPath RPA Developer | Automation Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Transparent Frosted Pill Navbar (Tabs Only) -->
+  <header class="nav-wrapper" id="navbar">
+    <div class="nav-pill">
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#certification">Certifications</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#project">Projects</a>
+        <a href="#production-rca">Production &amp; RCA</a>
+        <!-- Replace href with your actual LinkedIn profile URL -->
+        <a class="nav-linkedin" href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Asymmetric Bento Hero Section -->
+    <section class="hero-section">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-bento">
+          <!-- Left Main Story Card -->
+          <div class="hero-main-card">
+            <div class="hero-chip">
+              <span class="pulse-dot"></span>
+              <span>UiPath RPA Developer · 3.4 Years Experience</span>
+            </div>
+            <h1>Building reliable automation for <span class="highlight-text">real business outcomes.</span></h1>
+            <p class="hero-copy">
+              UiPath RPA Developer with 3.4 years of experience designing, developing, and supporting
+              enterprise automation across Finance, Accounting, and Healthcare. Focused on scalable
+              workflows, API-led integrations, data processing, intelligent document automation, and
+              dependable production delivery.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#expertise">
+                <span>Explore technical expertise</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#production-rca">
+                <span>Production &amp; RCA cases</span>
+              </a>
+              <!-- Replace href with your actual LinkedIn profile URL -->
+              <a class="btn btn-linkedin" href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Profile Portrait Card -->
+          <aside class="hero-profile-card" aria-label="Developer profile photo">
+            <div class="portrait-box">
+              <!-- Replace the src path below with your actual photo path (e.g., "assets/profile.jpg") -->
+              <img
+                id="profileImg"
+                src="assets/profile.jpg"
+                alt="UiPath RPA Developer Portrait"
+                onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';"
+              >
+              <div class="photo-fallback" id="photoFallback">
+                <div class="avatar-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+                <span class="fallback-title">Profile Photo</span>
+                <span class="fallback-sub">Update path in <code>src="assets/profile.jpg"</code></span>
+              </div>
+            </div>
+            <div class="profile-meta">
+              <div>
+                <strong>Automation Engineer</strong>
+                <span>UiPath · REFramework · IDP</span>
+              </div>
+              <span class="availability-tag">Open to Roles</span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Floating Rounded Metric Cards -->
+        <div class="metrics-row" aria-label="Experience highlights">
+          <div class="metric-pill">
+            <strong>3.4 yrs</strong>
+            <span>Total professional experience</span>
+          </div>
+          <div class="metric-pill">
+            <strong>3.2 yrs</strong>
+            <span>UiPath automation experience</span>
+          </div>
+          <div class="metric-pill">
+            <strong>20+</strong>
+            <span>Processes automated*</span>
+          </div>
+          <div class="metric-pill accent-card">
+            <strong>75%+</strong>
+            <span>Manual effort reduction in a project*</span>
+          </div>
+        </div>
+        <p class="metrics-footnote">*Project metrics based on the experience details supplied for this profile; retain only if you can substantiate them in an interview.</p>
+      </div>
+    </section>
+
+    <!-- Section 01: Professional Profile -->
+    <section id="profile" class="section-block">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Professional Profile</span>
+          <h2>From process understanding to production support</h2>
+          <p>Automation delivery is more than building a workflow. It requires understanding the business process, designing for exceptions, validating outcomes, and supporting the solution after go-live.</p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="soft-card">
+            <div class="card-icon teal-bg" aria-hidden="true">⌘</div>
+            <h3>Business process understanding</h3>
+            <p>Translate business requirements into automation designs, identify exception scenarios, and align workflows with operational needs.</p>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-icon amber-bg" aria-hidden="true">⚙</div>
+            <h3>Automation engineering</h3>
+            <p>Build maintainable UiPath workflows using reusable components, structured exception handling, queues, assets, and framework-based design.</p>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-icon slate-bg" aria-hidden="true">↗</div>
+            <h3>Production ownership</h3>
+            <p>Support releases, investigate failures, perform root-cause analysis, coordinate fixes, and help maintain reliable bot operations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Technical Expertise -->
+    <section id="expertise" class="section-block alt-surface">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Technical Toolkit</span>
+          <h2>Tools and technologies</h2>
+          <p>A broad automation toolkit spanning UiPath development, intelligent automation, programming, enterprise integrations, delivery practices, and version control.</p>
+        </div>
+
+        <div class="cards-grid cols-2">
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>RPA &amp; UiPath</h3>
+              <span class="pill-label">Core Stack</span>
+            </div>
+            <p>Building, structuring, orchestrating, and maintaining attended and unattended automations.</p>
+            <div class="tag-cloud">
+              <span class="chip">UiPath Studio &amp; Web Studio</span><span class="chip">Orchestrator</span>
+              <span class="chip">REFramework</span><span class="chip">Queues</span><span class="chip">Assets</span>
+              <span class="chip">Storage Buckets</span><span class="chip">Classic &amp; Modern Experience</span>
+              <span class="chip">Attended &amp; Unattended Bots</span><span class="chip">Object Repository</span>
+              <span class="chip">Custom Libraries</span><span class="chip">UiPath Triggers</span><span class="chip">Cron Expressions</span>
+            </div>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>AI &amp; Intelligent Automation</h3>
+              <span class="pill-label teal-pill">IDP &amp; GenAI</span>
+            </div>
+            <p>Document processing and AI-assisted capabilities within enterprise automation workflows.</p>
+            <div class="tag-cloud">
+              <span class="chip chip-teal">UiPath IXP</span><span class="chip chip-teal">Document Understanding (Classic / Modern)</span>
+              <span class="chip chip-teal">AI Center</span><span class="chip chip-teal">Action Center</span>
+              <span class="chip chip-teal">Generative Extractor</span><span class="chip chip-teal">UiPath GenAI Activities</span>
+              <span class="chip chip-teal">UiPath AI Agents</span><span class="chip chip-teal">LLM Integration</span>
+              <span class="chip chip-teal">Prompt Engineering</span>
+            </div>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>Programming &amp; Data</h3>
+              <span class="pill-label">Logic &amp; Scripting</span>
+            </div>
+            <p>Implementing business logic, data transformations, resilient workflows, and troubleshooting.</p>
+            <div class="tag-cloud">
+              <span class="chip">VB.NET</span><span class="chip">Python</span><span class="chip">SQL &amp; Databases</span>
+              <span class="chip">LINQ</span><span class="chip">OCR</span><span class="chip">Regex</span>
+              <span class="chip">Exception Handling</span><span class="chip">Retry Mechanisms</span>
+              <span class="chip">Logging</span><span class="chip">Workflow Design</span><span class="chip">Debugging</span>
+            </div>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>Automation &amp; Integration</h3>
+              <span class="pill-label">Enterprise APIs</span>
+            </div>
+            <p>Automating business applications and connecting workflows with enterprise services and data.</p>
+            <div class="tag-cloud">
+              <span class="chip">Web &amp; Legacy Desktop Applications</span><span class="chip">Excel</span>
+              <span class="chip">SharePoint</span><span class="chip">Outlook</span><span class="chip">PDF</span>
+              <span class="chip">VBA Macros</span><span class="chip">API Automation</span><span class="chip">REST APIs</span>
+              <span class="chip">HTTP Requests</span><span class="chip">JSON</span><span class="chip">XML</span>
+              <span class="chip">Postman</span><span class="chip">Orchestrator APIs</span><span class="chip">Integration Services</span>
+            </div>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>Delivery &amp; Collaboration</h3>
+              <span class="pill-label">SDLC &amp; Support</span>
+            </div>
+            <p>Taking automation from requirements and solution design through testing, release, and operational support.</p>
+            <div class="tag-cloud">
+              <span class="chip">SDLC</span><span class="chip">Agile / Scrum</span><span class="chip">Requirements Analysis</span>
+              <span class="chip">Solution Design Documents (SDD)</span><span class="chip">Process Flowcharts</span>
+              <span class="chip">Unit Testing</span><span class="chip">End-to-End UAT</span><span class="chip">Debugging</span>
+              <span class="chip">Root Cause Analysis (RCA)</span><span class="chip">Production Support</span>
+              <span class="chip">Change Management</span><span class="chip">On-site Stakeholder Collaboration</span>
+            </div>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-header-line">
+              <h3>Version Control &amp; Configuration</h3>
+              <span class="pill-label">Governance</span>
+            </div>
+            <p>Maintaining source control, configuration consistency, and collaborative development quality.</p>
+            <div class="tag-cloud">
+              <span class="chip">Git</span><span class="chip">GitHub</span>
+              <span class="chip">Configuration Management</span><span class="chip">Code Reviews</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="advisory-banner">
+          <strong>Portfolio Note:</strong> Keep each technology on the portfolio only where you can confidently explain your practical exposure. Distinguish production implementation from training, proof of concept, or working knowledge during interviews.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Certification & Training -->
+    <section id="certification" class="section-block">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Professional Credentials</span>
+          <h2>Certification &amp; Training</h2>
+          <p>UiPath certification pathways and instructor-led training focused on advanced automation, intelligent document processing, and agentic automation.</p>
+        </div>
+
+        <div class="cards-grid cols-2">
+          <article class="soft-card">
+            <div class="card-icon teal-bg" aria-hidden="true">✦</div>
+            <h3>UiPath Certifications</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>UiPath Certified Professional Advanced Automation Developer</strong> — Academy
+                <br>
+                <a class="credential-link" href="https://credentials.uipath.com/963a0e65-ed14-4940-8a26-0e0425d19d82#acc.mtISWUsw" target="_blank" rel="noopener noreferrer">View certification credential ↗</a>
+              </li>
+              <li><strong>UiPath Certified Specialized AI Associate</strong> — Academy</li>
+              <li><strong>UiPath Certified Associate Agentic Automation Developer</strong> — Academy</li>
+            </ul>
+          </article>
+
+          <article class="soft-card">
+            <div class="card-icon amber-bg" aria-hidden="true">▣</div>
+            <h3>UiPath Training — Offline (Instructor-Led)</h3>
+            <p>IXP, Document Understanding (Modern), Generative Extractor, Automation &amp; Integration Services, and Agentic Automation (AI Agents, Maestro BPMN).</p>
+            <div class="training-badge">
+              Organized by Valenta.io · Delivered on-site by the UiPath Team · September 2026
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: End-to-End Delivery (Interactive Stage Stepper) -->
+    <section id="delivery" class="section-block alt-surface">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">End-to-End Lifecycle</span>
+          <h2>How I approach an automation lifecycle</h2>
+          <p>Structured delivery with business context, technical quality, and operational readiness.</p>
+        </div>
+
+        <div class="stepper-grid">
+          <div class="step-card">
+            <span class="step-badge">Phase 01</span>
+            <h3>Discover &amp; analyse</h3>
+            <p>Understand the process, business rules, application landscape, volumes, risks, and exception scenarios.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Phase 02</span>
+            <h3>Design &amp; develop</h3>
+            <p>Prepare solution design, build reusable UiPath workflows, integrate APIs or databases, and implement robust exception handling.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Phase 03</span>
+            <h3>Test &amp; validate</h3>
+            <p>Support functional testing and UAT, validate business scenarios, and coordinate fixes for defects and edge cases.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Phase 04</span>
+            <h3>Deploy &amp; orchestrate</h3>
+            <p>Coordinate release deployment, publish packages, configure Orchestrator resources, and schedule or monitor jobs.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Phase 05</span>
+            <h3>Operate &amp; improve</h3>
+            <p>Monitor production runs, analyse logs, perform RCA, resolve issues, and improve reliability based on operational feedback.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Selected Projects -->
+    <section id="project" class="section-block">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Case Studies</span>
+          <h2>Automation projects across business domains</h2>
+          <p>Five case studies demonstrating process understanding, UiPath engineering, intelligent document processing, integration design, and operational outcomes.</p>
+        </div>
+
+        <div class="projects-stack">
+          <article class="project-showcase">
+            <div class="project-sidebar">
+              <span class="domain-pill delivered">01 · Finance Domain · Delivered</span>
+              <h3>Tax Return Processing Automation</h3>
+              <p>Automated individual and business tax-return processing through a coordinated suite of unattended workflows.</p>
+              <div class="tag-cloud">
+                <span class="chip">Queue-based automation</span>
+                <span class="chip">Orchestrator</span>
+                <span class="chip">REST APIs</span>
+                <span class="chip">SQL</span>
+                <span class="chip">Unattended Bots</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="detail-item">
+                <h4>Business Problem</h4>
+                <p>High-volume return processing involved repetitive filing and status activities across multiple environments. Manual coordination increased turnaround time and made audit traceability important.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Technical Expertise</h4>
+                <p>UiPath Studio, REFramework concepts, Orchestrator, queues and triggers, unattended robots, REST APIs, SQL/database audit logging, exception handling.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Solution Approach / Design</h4>
+                <p>Designed a queue-driven automation suite of nine workflows covering Return Filing, Restore, E-File, and Status Check. Orchestrator managed execution across production, preparer workstations, and secure-server environments. Backend API integration and centralized database logs supported status tracking and auditability.</p>
+              </div>
+              <div class="detail-item impact-box">
+                <h4>Business Impact</h4>
+                <p>Reported reduction of more than 75% in manual operations, with improved processing consistency, traceability, and operational visibility.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="project-sidebar">
+              <span class="domain-pill">02 · Healthcare Domain · Case Study</span>
+              <h3>Healthcare Document &amp; Case Processing</h3>
+              <p>A document-centric workflow for handling incoming healthcare records and routing validated cases to the appropriate operational queue.</p>
+              <div class="tag-cloud">
+                <span class="chip">Healthcare operations</span>
+                <span class="chip">PDF / OCR</span>
+                <span class="chip">Validation</span>
+                <span class="chip">Human review</span>
+                <span class="chip">Exception handling</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="detail-item">
+                <h4>Business Problem</h4>
+                <p>Healthcare operations can receive information in different formats and channels. Manual review, data entry, and follow-up can create delays, inconsistent records, and avoidable rework.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Technical Expertise</h4>
+                <p>UiPath Studio, Orchestrator, queues, Excel/PDF handling, OCR and Regex, SQL, structured exception handling, and Document Understanding capabilities where applicable.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Solution Approach / Design</h4>
+                <p>Map the intake process; classify incoming files; extract or capture required fields; validate mandatory values and business rules; route incomplete or low-confidence cases for human review; and update the downstream system with processing status. Keep validation, exception, and audit steps separate from the main workflow.</p>
+              </div>
+              <div class="detail-item impact-box">
+                <h4>Business Impact</h4>
+                <p>Position the outcome around reduced repetitive data entry, more consistent validation, faster case routing, and clearer exception visibility. Add actual volume, accuracy, or time-saved figures only when you can verify them.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="project-sidebar">
+              <span class="domain-pill">03 · Accounting Domain · Case Study</span>
+              <h3>Accounts Payable &amp; Invoice Validation</h3>
+              <p>A structured workflow for capturing invoice information, checking business rules, and preparing validated records for downstream accounting processing.</p>
+              <div class="tag-cloud">
+                <span class="chip">Invoice processing</span>
+                <span class="chip">Excel / PDF</span>
+                <span class="chip">SQL</span>
+                <span class="chip">Business validation</span>
+                <span class="chip">API integration</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="detail-item">
+                <h4>Business Problem</h4>
+                <p>Invoice handling often requires repetitive extraction from PDFs or emails, comparison against reference data, duplicate checks, and follow-up on mismatches.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Technical Expertise</h4>
+                <p>UiPath Studio, Excel, Outlook, PDF activities, OCR/Regex, VB.NET, LINQ, SQL, REST/HTTP requests, JSON, queues, and Orchestrator.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Solution Approach / Design</h4>
+                <p>Collect invoices from the agreed source; extract key fields; normalize supplier, invoice number, date, and amount; validate mandatory fields and duplicate conditions against reference data; route exceptions for review; and write validated results and processing status to the target system or database.</p>
+              </div>
+              <div class="detail-item impact-box">
+                <h4>Business Impact</h4>
+                <p>Describe improvements in data quality, duplicate detection, processing turnaround, and reduced manual checks. Include only measured time savings or accuracy improvements from the actual implementation.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="project-sidebar">
+              <span class="domain-pill delivered">04 · Finance Ops · Delivered</span>
+              <h3>AI-Powered Transaction Reconciliation</h3>
+              <p>An intelligent automation solution that validates and reconciles transactions between source documents and a web application using AI-powered extraction and tolerance-based validation.</p>
+              <div class="tag-cloud">
+                <span class="chip chip-teal">UiPath IXP</span>
+                <span class="chip chip-teal">Generative Extractor</span>
+                <span class="chip chip-teal">UiPath Apps</span>
+                <span class="chip">Tolerance-based validation</span>
+                <span class="chip">Weekly reconciliation</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="detail-item">
+                <h4>Business Problem</h4>
+                <p>Transaction details had to be interpreted from source documents and compared with records in a web application. Differences across transaction types required consistent validation, clear exception visibility, and a recurring process for review and resolution.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Technical Expertise</h4>
+                <p>UiPath IXP, Generative Extractor, UiPath Studio, UiPath Apps, web application automation, transaction-type validation, tolerance-based business rules, job summary reporting, exception handling, notifications, and escalation workflows.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Solution Approach / Design</h4>
+                <p>Used IXP and Generative Extractor to extract transaction data from source documents. Applied transaction-type-specific validation and tolerance rules against the corresponding web application records. Flagged mismatches for review and generated a job summary report showing the percentage of transactions reconciled. Built a UiPath App so clients could review flagged exceptions and trigger resolution actions. Automated notifications and escalation as part of the weekly reconciliation cycle.</p>
+              </div>
+              <div class="detail-item impact-box">
+                <h4>Business Impact</h4>
+                <p>Provided a measurable view of reconciliation progress through the percentage-reconciled summary, improved visibility of mismatches, and gave clients a structured interface to review exceptions and initiate resolution. Weekly notifications and escalation helped standardize follow-up. Add actual reconciliation-rate or time-saving figures only if you have measured results.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="project-sidebar">
+              <span class="domain-pill">05 · Enterprise Operations · Case Study</span>
+              <h3>Cross-Functional Operations Automation</h3>
+              <p>Automations connecting business applications and shared data sources to reduce repetitive coordination across operational teams.</p>
+              <div class="tag-cloud">
+                <span class="chip">Cross-application automation</span>
+                <span class="chip">Excel / SharePoint</span>
+                <span class="chip">REST APIs</span>
+                <span class="chip">Orchestrator</span>
+                <span class="chip">Production support</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="detail-item">
+                <h4>Business Problem</h4>
+                <p>Recurring operational activities can involve moving data between web or legacy applications, spreadsheets, shared repositories, and email. Manual hand-offs can cause delays, missed updates, and limited process visibility.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Technical Expertise</h4>
+                <p>UiPath Studio, web and desktop automation, Excel/VBA, SharePoint, Outlook, SQL, REST APIs, Orchestrator assets and triggers, Git, and production support practices.</p>
+              </div>
+              <div class="detail-item">
+                <h4>Solution Approach / Design</h4>
+                <p>Break the process into reusable workflow components; centralize configurable values in assets or configuration files; automate application updates and data exchange; add validation, retry, logging, and exception paths; and schedule or monitor execution through Orchestrator. Validate end-to-end scenarios with business users before release.</p>
+              </div>
+              <div class="detail-item impact-box">
+                <h4>Business Impact</h4>
+                <p>Connect the result to fewer manual hand-offs, more reliable updates, improved turnaround, and better operational visibility. Select one real process from your HR, Operations, or other cross-department work and replace this overview with its actual details.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="advisory-banner">
+          <strong>Accuracy Note:</strong> Projects 01 and 04 reflect project details you supplied. Projects 02, 03, and 05 are experience-level case-study structures based on your stated domains and skill set, not verified project histories. Before publishing, replace illustrative descriptions with the exact workflows you worked on, remove technologies you did not use hands-on, and include only business-impact figures you can substantiate.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Live Production Incidents & RCA (Interactive Filterable / Expandable Cards) -->
+    <section id="production-rca" class="section-block alt-surface">
+      <div class="container">
+        <div class="section-intro">
+          <span class="section-eyebrow">Production Support &amp; Troubleshooting</span>
+          <h2>Live Production Incidents &amp; Root Cause Analysis (RCA)</h2>
+          <p>Real-world production issues resolved during live unattended bot executions—covering symptom triage, root cause isolation, permanent code fixes, and preventative guardrails.</p>
+        </div>
+
+        <!-- Interactive Scenario Filter Tabs -->
+        <div class="rca-tabs" role="tablist" aria-label="Filter RCA scenarios">
+          <button class="rca-tab active" data-filter="all" role="tab" aria-selected="true">All Scenarios (4)</button>
+          <button class="rca-tab" data-filter="ui" role="tab" aria-selected="false">UI &amp; Selectors</button>
+          <button class="rca-tab" data-filter="api" role="tab" aria-selected="false">Orchestrator &amp; APIs</button>
+          <button class="rca-tab" data-filter="data" role="tab" aria-selected="false">Excel &amp; Memory</button>
+          <button class="rca-tab" data-filter="vdi" role="tab" aria-selected="false">Unattended VDI</button>
+        </div>
+
+        <div class="cards-grid cols-2" id="rcaGrid">
+          <article class="soft-card rca-card" data-category="ui">
+            <div class="rca-top">
+              <span class="rca-tag">Scenario 01 · UI &amp; Selectors</span>
+              <span class="rca-code">SelectorNotFoundException</span>
+            </div>
+            <h3>Dynamic Web Portal DOM &amp; Frame ID Shifts After Vendor Patch</h3>
+            <div class="rca-stage">
+              <span class="stage-label">Live Symptom</span>
+              <p>Performer bots suddenly failed mid-run with <code>SelectorNotFoundException</code> on the tax/finance portal submission screen following an unannounced weekend vendor UI deployment.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Root Cause Analysis (RCA)</span>
+              <p>Exception screenshots and UI Explorer inspection revealed that the vendor introduced dynamic React/Angular <code>id</code> attributes and shifted nested <code>&lt;iframe&gt;</code> indices, breaking strict selector bindings.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Resolution &amp; Fix</span>
+              <p>Migrated target elements to <strong>Modern Object Repository</strong> descriptors using stable <code>aaname</code>, <code>innertext</code>, and relative anchor base pairs, eliminating volatile <code>id</code>/<code>idx</code> attributes and deploying an emergency hotfix package.</p>
+            </div>
+            <div class="rca-stage guardrail-box">
+              <span class="stage-label">Preventative Guardrail</span>
+              <p>Added pre-execution UI health-check validation in REFramework <code>InitAllApplications</code> to verify critical DOM anchors before pulling queue transactions.</p>
+            </div>
+          </article>
+
+          <article class="soft-card rca-card" data-category="api">
+            <div class="rca-top">
+              <span class="rca-tag">Scenario 02 · Orchestrator &amp; APIs</span>
+              <span class="rca-code">HTTP 429 · Queue Stalling</span>
+            </div>
+            <h3>Multi-Bot API Rate-Limit Throttling &amp; Orphaned "In Progress" Items</h3>
+            <div class="rca-stage">
+              <span class="stage-label">Live Symptom</span>
+              <p>During peak month-end batch runs across 4 concurrent unattended bots, REST API status updates intermittently failed with <code>HTTP 429 (Too Many Requests)</code>, leaving transactions stuck in <em>In Progress</em> status.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Root Cause Analysis (RCA)</span>
+              <p>Orchestrator logs and Postman load tests showed simultaneous parallel workers exceeding the target endpoint's 60 requests/minute threshold, while abrupt host timeouts prevented <code>Set Transaction Status</code> from executing.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Resolution &amp; Fix</span>
+              <p>Implemented an <strong>Exponential Backoff Retry Scope</strong> around HTTP Request activities honoring the API <code>Retry-After</code> header, staggered Queue Trigger concurrency, and reclaimed orphaned items via Orchestrator API cleanup.</p>
+            </div>
+            <div class="rca-stage guardrail-box">
+              <span class="stage-label">Preventative Guardrail</span>
+              <p>Configured automated queue-SLA alerting and centralized API rate-token throttling in Orchestrator Assets to regulate multi-bot burst traffic.</p>
+            </div>
+          </article>
+
+          <article class="soft-card rca-card" data-category="data">
+            <div class="rca-top">
+              <span class="rca-tag">Scenario 03 · Excel &amp; Memory</span>
+              <span class="rca-code">COMException · Bot Hang</span>
+            </div>
+            <h3>Zombie Excel Processes &amp; Shared Drive File Locks in High-Volume Runs</h3>
+            <div class="rca-stage">
+              <span class="stage-label">Live Symptom</span>
+              <p>After processing ~350+ consecutive invoice/reconciliation rows, bot execution degraded sharply and threw <code>COMException: Cannot access file because it is being used by another process</code>.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Root Cause Analysis (RCA)</span>
+              <p>Windows Task Manager and PerfMon diagnostics on the VDI showed orphaned background <code>EXCEL.EXE</code> instances holding file locks and consuming 85%+ RAM due to repeated Excel Application Scope opens inside a loop.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Resolution &amp; Fix</span>
+              <p>Refactored data processing to read bulk sheets into in-memory <code>DataTable</code> structures using <strong>Workbook activities</strong> and <strong>LINQ</strong>, performed all transformations in memory, and wrote consolidated outputs once per batch.</p>
+            </div>
+            <div class="rca-stage guardrail-box">
+              <span class="stage-label">Preventative Guardrail</span>
+              <p>Added deterministic cleanup in REFramework <code>CloseAllApplications</code> / <code>KillAllProcesses</code> scoped strictly to the current Windows user session ID.</p>
+            </div>
+          </article>
+
+          <article class="soft-card rca-card" data-category="vdi">
+            <div class="rca-top">
+              <span class="rca-tag">Scenario 04 · Unattended VDI</span>
+              <span class="rca-code">Timeout · RDP Session Lock</span>
+            </div>
+            <h3>Unattended Screen Resolution Mismatch &amp; Minimized RDP UI Failures</h3>
+            <div class="rca-stage">
+              <span class="stage-label">Live Symptom</span>
+              <p>Scheduled overnight jobs passed cleanly in UAT when watched over RDP, but failed in unattended production with element visibility and click timeouts on a legacy desktop ERP application.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Root Cause Analysis (RCA)</span>
+              <p>Comparing UAT vs. Production runtime logs and robot settings revealed the VDI defaulted to <code>1024×768</code> headless resolution on disconnect, clipping off-screen ERP buttons, while hardware-click activities failed on a locked session.</p>
+            </div>
+            <div class="rca-stage">
+              <span class="stage-label">Resolution &amp; Fix</span>
+              <p>Standardized robot resolution settings in Orchestrator (<code>1920×1080</code>, 32-bit color depth), enabled <code>LoginToConsole = False</code>, and converted UI interactions to background-compatible <strong>SimulateClick / Chromium API</strong> input modes.</p>
+            </div>
+            <div class="rca-stage guardrail-box">
+              <span class="stage-label">Preventative Guardrail</span>
+              <p>Created an environment readiness checklist enforced before UAT sign-off verifying Robot Tray service mode, display resolution, and background input compatibility.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Deep Forest Teal Playbook Callout -->
+        <div class="playbook-card">
+          <div class="playbook-head">
+            <span class="playbook-eyebrow">Incident Response Standard</span>
+            <h3>4-Step Production Triage Playbook</h3>
+          </div>
+          <div class="playbook-steps">
+            <div class="pb-item">
+              <span class="pb-num">1</span>
+              <div>
+                <strong>Contain &amp; Recover</strong>
+                <p>Inspect Orchestrator logs and screenshots; safely retry or quarantine poisoned queue items to protect SLAs.</p>
+              </div>
+            </div>
+            <div class="pb-item">
+              <span class="pb-num">2</span>
+              <div>
+                <strong>Isolate Root Cause</strong>
+                <p>Reproduce failure in UAT using masked production payloads and trace selector, API, or memory telemetry.</p>
+              </div>
+            </div>
+            <div class="pb-item">
+              <span class="pb-num">3</span>
+              <div>
+                <strong>Patch &amp; Regression Test</strong>
+                <p>Commit fix via Git, execute regression suite, and deploy versioned NuGet package to Orchestrator.</p>
+              </div>
+            </div>
+            <div class="pb-item">
+              <span class="pb-num">4</span>
+              <div>
+                <strong>Document RCA</strong>
+                <p>Log root cause, permanent fix, and preventative guardrails in the operational runbook.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <div class="footer-title">UiPath RPA Developer · Automation Engineering</div>
+        <p class="footer-note">Professional profile and technical portfolio. Update project metrics and AI capability labels to match verifiable hands-on experience before sharing with recruiters.</p>
+      </div>
+      <!-- Replace href with your actual LinkedIn profile URL -->
+      <a class="btn btn-linkedin" href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+        </svg>
+        <span>Connect on LinkedIn ↗</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
